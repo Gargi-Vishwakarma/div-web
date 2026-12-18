@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Page</title>
+    <style>
+      .div1 {
+        display: flex;
+		gap:15px;
+		
+      }
+      .div2 {
+        margin-top: 30px;
+        
+		gap:20px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        padding: 50px;
+        text-align: center;
+		background-color: rgb(193, 227, 246);
+		margin-left: 30px;
+		height: 350px;
+		width: 300px;
+      }
+      .div2 img {
+        height: 200px;
+		width:230px;
+      }
+	  .div3{
+	    color:rgb(3, 41, 66)
+	  }
+    </style>
+  </head>
+  <body>
+    <div class="div1">
+      <div class="div2">
+        <img src=" " id="image0" />
+        <div id="id0"  class="div3"></div>
+        <div id="name0"  class="div3"></div>
+        <div id="price0"  class="div3"></div>
+        <div id="category0"  class="div3"></div>
+        <div id="description0"  class="div3"></div>
+        <div id="stock0"  class="div3"></div>
+        <div id="rating0"  class="div3"></div>
+      </div>
+      <div class="div2">
+        <img src=" " id="image1" />
+        <div id="id1"  class="div3"></div>
+        <div id="name1"  class="div3"></div>
+        <div id="price1"  class="div3"></div>
+        <div id="category1"  class="div3"></div>
+        <div id="description1"  class="div3"></div>
+        <div id="stock1"  class="div3"></div>
+        <div id="rating1"  class="div3"></div>
+      </div>
+      <div class="div2">
+        <img src=" " id="image2" />
+        <div id="id2"  class="div3"></div>
+        <div id="name2"  class="div3"></div>
+        <div id="price2"  class="div3"></div>
+        <div id="category2"  class="div3"></div>
+        <div id="description2"  class="div3"></div>
+        <div id="stock2"  class="div3"></div>
+        <div id="rating2"  class="div3"></div>
+      </div>
+    </div>
+
+    <div class="div1">
+      <div class="div2">
+        <img src=" " id="image3" />
+        <div id="id3"  class="div3"></div>
+        <div id="name3"  class="div3"></div>
+        <div id="price3"  class="div3"></div>
+        <div id="category3"  class="div3"></div>
+        <div id="description3"  class="div3"></div>
+        <div id="stock3"  class="div3"></div>
+        <div id="rating3"  class="div3"></div>
+      </div>
+      <div class="div2">
+        <img src=" " id="image4" />
+        <div id="id4"  class="div3"></div>
+        <div id="name4"  class="div3"></div>
+        <div id="price4"  class="div3"></div>
+        <div id="category4"  class="div3"></div>
+        <div id="description4"  class="div3"></div>
+        <div id="stock4"  class="div3"></div>
+        <div id="rating4"  class="div3"></div>
+      </div>
+      <div class="div2">
+        <img src=" " id="image5" />
+        <div id="id5"  class="div3"></div>
+        <div id="name5"  class="div3"></div>
+        <div id="price5"  class="div3"></div>
+        <div id="category5"  class="div3"></div>
+        <div id="description5"  class="div3"></div>
+        <div id="stock5"  class="div3"></div>
+        <div id="rating5"  class="div3"></div>
+      </div>
+    </div>
+
+    <script>
+      const products = [
+        {
+          id: 1,
+          name: "iPhone 15",
+          price: 65000,
+          category: "Mobile",
+          description: "Apple SmartPhone with A16 Bionic chip",
+          image: "https://kirtisales.in/wp-content/uploads/2024/04/APPLE-IPHONE-15-256GB.jpg",
+          stock: 10,
+          rating: 4.5,
+        },
+        {
+          id: 2,
+          name: "Dell Laptop",
+          price: 75000,
+          category: "Laptop",
+          description: "Dell Performance Laptop with Intel i7",
+          image:"https://i.dell.com/assetlink/img/en/2602g0011-gl-cs-co-site-banner-da14250t-da16250t-1024x768-1280x1280-1-dl12rkvh-original.jpeg",
+          stock: 5,
+          rating: 4.7,
+        },
+        {
+          id: 3,
+          name: "Asus Pad",
+          price: 45000,
+          category: "Tablet",
+          description: "Asus Tablet for productivity and gaming",
+          image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGkIerVnLdvpW05FHiHme1Mgtttu54LcgSsLfqy81we8xi83JupBxju4E&s=10",
+          stock: 7,
+          rating: 4.3,
+        },
+        {
+          id: 4,
+          name: "Sony WH-1000XM5",
+          price: 29990,
+          category: "Audio",
+          description: "Wireless Noise Cancelling Headphones",
+          image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmRsKZhTjZ3TAT4aF2-mI3gYs2V0yq-PT62EJRRToT9A&s=10",
+          stock: 15,
+          rating: 4.8,
+        },
+        {
+          id: 5,
+          name: "Samsung Galaxy Watch 6",
+          price: 24000,
+          category: "Wearable",
+          description: "Smartwatch with fitness and sleep tracking",
+          image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnWCqYzUqE_P-YbEfBvBQeXQ_I0wdTYu_q_xfDlvgFPQ&s=10",
+          stock: 12,
+          rating: 4.4,
+        },
+        {
+          id: 6,
+          name: "Logitech MX Master 3S",
+          price: 9500,
+          category: "Accessories",
+          description: "Wireless Performance Mouse for creators",
+          image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2aZ7MUUfI1yAvHvI3suKlEOI5QqupusdoSmGUycCb0g&s=10",
+          stock: 20,
+          rating: 4.9,
+        },
+      ];
+
+      document.getElementById("image0").src = products[0].image;
+      document.getElementById("id0").innerHTML = products[0].id;
+      document.getElementById("name0").innerHTML = products[0].name;
+      document.getElementById("price0").innerHTML = products[0].price;
+      document.getElementById("category0").innerHTML = products[0].category;
+      document.getElementById("description0").innerHTML =products[0].description;
+      document.getElementById("stock0").innerHTML = products[0].stock;
+      document.getElementById("rating0").innerHTML = products[0].rating;
+
+      document.getElementById("image1").src = products[1].image;
+      document.getElementById("id1").innerHTML = products[1].id;
+      document.getElementById("name1").innerHTML = products[1].name;
+      document.getElementById("price1").innerHTML = products[1].price;
+      document.getElementById("category1").innerHTML = products[1].category;
+      document.getElementById("description1").innerHTML = products[1].description;
+      document.getElementById("stock1").innerHTML = products[1].stock;
+      document.getElementById("rating1").innerHTML = products[1].rating;
+
+      document.getElementById("image2").src = products[2].image;
+      document.getElementById("id2").innerHTML = products[2].id;
+      document.getElementById("name2").innerHTML = products[2].name;
+      document.getElementById("price2").innerHTML = products[2].price;
+      document.getElementById("category2").innerHTML = products[2].category;
+      document.getElementById("description2").innerHTML = products[2].description;
+      document.getElementById("stock2").innerHTML = products[2].stock;
+      document.getElementById("rating2").innerHTML = products[2].rating;
+
+      document.getElementById("image3").src = products[3].image;
+      document.getElementById("id3").innerHTML = products[3].id;
+      document.getElementById("name3").innerHTML = products[3].name;
+      document.getElementById("price3").innerHTML = products[3].price;
+      document.getElementById("category3").innerHTML = products[3].category;
+      document.getElementById("description3").innerHTML = products[3].description;
+      document.getElementById("stock3").innerHTML = products[3].stock;
+      document.getElementById("rating3").innerHTML = products[3].rating;
+
+      document.getElementById("image4").src = products[4].image;
+      document.getElementById("id4").innerHTML = products[4].id;
+      document.getElementById("name4").innerHTML = products[4].name;
+      document.getElementById("price4").innerHTML = products[4].price;
+      document.getElementById("category4").innerHTML = products[4].category;
+      document.getElementById("description4").innerHTML = products[4].description;
+      document.getElementById("stock4").innerHTML = products[4].stock;
+      document.getElementById("rating4").innerHTML = products[4].rating;
+
+      document.getElementById("image5").src = products[5].image;
+      document.getElementById("id5").innerHTML = products[5].id;
+      document.getElementById("name5").innerHTML = products[5].name;
+      document.getElementById("price5").innerHTML = products[5].price;
+      document.getElementById("category5").innerHTML = products[5].category;
+      document.getElementById("description5").innerHTML = products[5].description;
+      document.getElementById("stock5").innerHTML = products[5].stock;
+      document.getElementById("rating5").innerHTML = products[5].rating;
+
+      //   for (let i = 0; i < products.length; i++) {
+      //     let num = i;
+      //     document.getElementById("image" + num).src = products[i].image;
+      //     document.getElementById("id" + num).innerHTML = products[i].id;
+      //     document.getElementById("name" + num).innerHTML = products[i].name;
+      //     document.getElementById("price" + num).innerHTML = products[i].price;
+      //     document.getElementById("category" + num).innerHTML =
+      //       products[i].category;
+      //     document.getElementById("description" + num).innerHTML =
+      //       products[i].description;
+      //     document.getElementById("stock" + num).innerHTML = products[i].stock;
+      //     document.getElementById("rating" + num).innerHTML = products[i].rating;
+      //   }
+    </script>
+  </body>
+</html>

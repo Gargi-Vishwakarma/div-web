@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		h4{
+			color:rgb(14, 102, 157);
+			font-size: 18px;
+		}
+		.div2{
+			box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+			height:480px;
+			width:400px;
+			text-align: center;
+			padding-top: 20px;
+			font-family:cursive;
+			margin-top: 30px;
+			background-color:rgb(255, 253, 223);
+		}
+		#food{
+			flex-wrap: wrap;
+			display: flex;
+			gap:30px;
+			margin-left: 50px;
+		}
+		body{
+			background-color:rgb(151, 205, 234);
+		}
+		span{
+			color:rgb(238, 22, 22);
+			font-size: 20px ;
+			font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		}
+	</style>
+</head>
+<body>
+    <div id="food"> </div>
+	<script>
+
+const menuItems = [
+  {
+	image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLsv3SjBrn1ywAVAuTCSA6qj6RN1BWAJZxXSkZgNFKug&s=10",
+    id: 1,
+    name: "Masala Dosa",
+    price: 120,
+    category: "Breakfast",
+    description: "Crispy rice crepe stuffed with spiced potato filling, served with chutney and sambar"
+  },
+  {
+	image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRipqV9rK1dzYqrrboBbcItvHKzx8LnJ08imiV3vPkZ7w&s=10",
+    id: 2,
+    name: "Paneer Tikka Bowl",
+    price: 240,
+    category: "Lunch",
+    description: "Grilled cottage cheese cubes with aromatic rice, salad, and mint dip"
+  },
+  {
+	image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRREbn44K28GtFKbv73YBCXqHW89MkXCH2bp9Q5QUIdVw&s=10",
+    id: 3,
+    name: "Adrak Chai & Samosa",
+    price: 65,
+    category: "Teatime",
+    description: "Hot ginger spiced tea paired with a crisp savory pastry"
+  },
+  {
+	image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcU6-w0Nt0tzdYjKvhO3XJyxZwSGWuzQBxzKK6mv606w&s=10",
+    id: 4,
+    name: "Cold Coffee Frappe",
+    price: 150,
+    category: "Drinks",
+    description: "Blended iced coffee topped with creamy froth and cocoa dust",
+  },
+  {
+	image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlDPTY77yC6fiauD-mXTN-_Njs5UI9dJXMQWTFk7Q0LFe2zovcirdTKsw&s=10",
+    id: 5,
+    name: "Gulab Jamun",
+    price: 90,
+    category: "Sweets",
+    description: "Soft milk-solid dumplings soaked in warm cardamom sugar syrup"
+  },
+  {
+	image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE2Zq79kpiEia29HUVbDiDAYqbzQ6VFlNpV8nlhk8K4A&s",
+    id: 6,
+    name: "Belgian Chocolate Truffle",
+    price: 180,
+    category: "Cakes",
+    description: "Rich dark chocolate sponge layered with smooth ganache"
+  }
+];
+
+document.getElementById('food').innerHTML= menuItems.map(i=>(
+	`<div class="div1">
+	    <div class="div2">
+		<img src=${i.image} height='300' width='300'>
+        <div>${i.id}</div>
+		<div><span>${i.name}</span></div>
+		<div>Price: ${i.price}</div>
+		<div>${i.category}</div>
+		<div>${i.description}</div>
+		</div>
+	</div>`
+)).join('');
+	</script>
+</body>
+</html>
